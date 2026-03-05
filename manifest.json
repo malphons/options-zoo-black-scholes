@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "black-scholes",
+      "name": "Black-Scholes Pricing",
+      "short_description": "The cornerstone continuous-time model for European option pricing. Explore the pricing surface, understand log-normal dynamics, and see how parameters shape option value.",
+      "task": "pricing",
+      "subcategory": "analytical",
+      "tags": ["black-scholes", "european", "log-normal"],
+      "year_introduced": 1973,
+      "key_paper": "Black & Scholes (1973), Merton (1973)",
+      "complexity": "intermediate",
+      "use_cases": ["European option pricing", "Benchmark model", "Greeks derivation"],
+      "related_models": ["greeks", "implied-vol", "heston"]
+    }
+  ]
+}

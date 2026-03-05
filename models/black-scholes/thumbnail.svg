@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2128"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="surfaceGrad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#238636" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="surfaceGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#238636" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="surfaceGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#238636" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" fill="url(#bg)" rx="8"/>
+
+  <!-- Grid lines for 3D effect -->
+  <g stroke="#30363d" stroke-width="0.5" opacity="0.5">
+    <line x1="60" y1="200" x2="180" y2="100"/>
+    <line x1="100" y1="200" x2="220" y2="100"/>
+    <line x1="140" y1="200" x2="260" y2="100"/>
+    <line x1="180" y1="200" x2="300" y2="100"/>
+    <line x1="220" y1="200" x2="340" y2="100"/>
+    <line x1="60" y1="200" x2="340" y2="200"/>
+    <line x1="80" y1="185" x2="340" y2="185"/>
+    <line x1="100" y1="170" x2="340" y2="170"/>
+    <line x1="120" y1="155" x2="340" y2="155"/>
+    <line x1="140" y1="140" x2="340" y2="140"/>
+  </g>
+
+  <!-- Surface wave lines - back to front -->
+  <path d="M140 105 Q180 70, 220 85 Q260 100, 300 60 L340 75"
+        fill="none" stroke="url(#surfaceGrad3)" stroke-width="2"/>
+  <path d="M120 125 Q165 80, 210 100 Q260 120, 310 65 L345 85"
+        fill="none" stroke="url(#surfaceGrad3)" stroke-width="2"/>
+
+  <!-- Mid surface lines -->
+  <path d="M100 148 Q155 95, 205 118 Q255 140, 315 75 L350 100"
+        fill="none" stroke="url(#surfaceGrad2)" stroke-width="2.5"/>
+  <path d="M85 165 Q145 108, 200 135 Q255 158, 320 90 L355 115"
+        fill="none" stroke="url(#surfaceGrad2)" stroke-width="2.5"/>
+
+  <!-- Front surface lines (most visible) -->
+  <path d="M70 182 Q135 125, 195 152 Q255 175, 325 105 L360 130"
+        fill="none" stroke="url(#surfaceGrad1)" stroke-width="3"/>
+  <path d="M60 200 Q130 145, 190 170 Q255 192, 330 120 L365 148"
+        fill="none" stroke="url(#surfaceGrad1)" stroke-width="3"/>
+
+  <!-- Filled surface area between two front lines for depth -->
+  <path d="M70 182 Q135 125, 195 152 Q255 175, 325 105 L360 130
+           L365 148 L330 120 Q255 192, 190 170 Q130 145, 60 200 Z"
+        fill="url(#surfaceGrad1)" opacity="0.15"/>
+
+  <!-- Axis labels -->
+  <text x="200" y="230" text-anchor="middle" fill="#8b949e" font-family="system-ui, sans-serif" font-size="11">Spot Price (S)</text>
+  <text x="38" y="150" text-anchor="middle" fill="#8b949e" font-family="system-ui, sans-serif" font-size="11" transform="rotate(-90, 38, 150)">Option Value</text>
+  <text x="355" y="215" text-anchor="end" fill="#8b949e" font-family="system-ui, sans-serif" font-size="10">Volatility (&#963;)</text>
+
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" fill="#e6edf3" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Black-Scholes Pricing Surface</text>
+
+  <!-- Accent dot at current position -->
+  <circle cx="255" cy="158" r="4" fill="#3fb950" opacity="0.9"/>
+  <circle cx="255" cy="158" r="7" fill="none" stroke="#3fb950" stroke-width="1" opacity="0.5"/>
+</svg>
